@@ -1,0 +1,6 @@
+=== Pemain 3 ==
+Nama Pemain    : Jordi Amat
+Posisi         : CB
+Klub Asal      : Johor Darul Ta'zim
+Umur           : 32
+Tinggi (cm)    : 182
